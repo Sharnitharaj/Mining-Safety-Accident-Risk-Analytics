@@ -1,6 +1,12 @@
 # ⛏️ Mining Safety & Accident Risk Analytics
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3.0+-blue?logo=python&logoColor=white](https://img.shields.io/badge/Python-3.0+-blue?logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Pandas-Data%20Analysis-purple?logo=pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-purple?logo=pandas)" />   \<img src="[https://img.shields.io/badge/Matplotlib-Visualization-orange](https://img.shields.io/badge/Matplotlib-Visualization-orange)" />   \<img src="[https://img.shields.io/badge/Seaborn-Statistical%20Plots-teal](https://img.shields.io/badge/Seaborn-Statistical%20Plots-teal)" />   \<img src="[https://img.shields.io/badge/Status-Completed-success](https://img.shields.io/badge/Status-Completed-success)" /> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.0+-blue?logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-Data%20Analysis-purple?logo=pandas" />
+  <img src="https://img.shields.io/badge/Matplotlib-Visualization-orange" />
+  <img src="https://img.shields.io/badge/Seaborn-Statistical%20Plots-teal" />
+  <img src="https://img.shields.io/badge/Status-Completed-success" />
+</p>
 
 ## 📌 Project Overview
 
@@ -172,15 +178,15 @@ This file contains the cleaned and processed mining accident dataset and can be 
 
 ## 👩‍💻 Author
 
-\<p align="center">
-&#x20; \<b>Sharnitha Raj\</b>
-&#x20; \<br/>
-&#x20; Data Analytics | Python
-&#x20; \<br/>\<br/>
-&#x20; \<a href="[https://github.com/Sharnitharaj](https://github.com/Sharnitharaj)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Sharnitharaj-black?logo=github](https://img.shields.io/badge/GitHub-Sharnitharaj-black?logo=github)" />
-&#x20; \</a>
-\</p>
+<p align="center">
+  <b>Sharnitha Raj</b>
+  <br/>
+  Data Analytics | Python
+  <br/><br/>
+  <a href="https://github.com/Sharnitharaj">
+    <img src="https://img.shields.io/badge/GitHub-Sharnitharaj-black?logo=github" />
+  </a>
+</p>
 
 ## 📜 Version History
 
@@ -206,9 +212,8 @@ No license has been specified for this project.
 - [Python Basic Project](https://github.com/geethag-sys/Python_basic_project/blob/main/README.md) – For the README format reference.
 
 ---
-
-\<p align="center">
-&#x20; ⭐ \<b>Thank you for visiting this project!\</b> ⭐
-&#x20; \<br/>
-&#x20; \<i>Turning mining accident data into meaningful safety insights.\</i>
-\</p>
+<p align="center">
+  ⭐ <b>Thank you for visiting this project!</b> ⭐
+  <br/>
+  <i>Turning mining accident data into meaningful safety insights.</i>
+</p>

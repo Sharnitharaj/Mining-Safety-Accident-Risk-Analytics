@@ -1,98 +1,89 @@
-# Mining Safety & Accident Risk Analytics
+# Project Title
 
-## 📌 Project Overview
+Mining Safety & Accident Risk Analytics
 
-Mining operations involve several occupational hazards that can lead to workplace accidents and injuries. Understanding accident patterns and identifying common risk factors are important for improving workplace safety.
+## Description
 
-**Mining Safety & Accident Risk Analytics** is a data analytics project that explores historical mining accident records using Python. The project focuses on identifying accident trends, examining injury severity, understanding contributing factors, and discovering patterns across different mining operations.
+This project uses Python to analyze 9,000 U.S. mining accident reports from 2000 through 2026. It examines which accident types appear most often, how injury outcomes differ across mine types and occupations, and how much work time was lost.
 
-The analysis aims to convert raw accident records into meaningful insights that can help highlight potential safety concerns and support better decision-making.
+The analysis standardizes category labels, checks for duplicates, and preserves missing measurements. Four derived fields expand the original 25 columns to 29. The notebook includes descriptive statistics and 16 visualizations.
 
-## 📂 Dataset Information
+### Key Findings
 
-The dataset is sourced from the **Mine Safety and Health Administration (MSHA)**, a U.S. government agency that collects and maintains mining accident and injury records.
+* 8,003 reports recorded at least one injury. Together, they accounted for 8,483 injuries.
+* The remaining 997 reports recorded zero injuries.
+* Days Away From Work Only was the most common severity category, with 2,898 reports.
+* Struck by... NEC and Over-exertion NEC tied for the most frequent accident type, with 1,010 reports each. NEC means “not elsewhere classified.”
+* Among 7,450 reports with known lost workdays, the median was 0 days and the mean was 28.84 days. A small number of long absences raised the average.
 
-| Dataset Details | Information |
-|---|---|
-| Source | U.S. Mine Safety and Health Administration (MSHA) |
-| Total Records | 9,000 |
-| Total Columns | 25 |
-| File Format | CSV |
-| Domain | Mining Safety and Occupational Accidents |
+The dataset may cover only part of 2026. Comparing accident rates across groups requires exposure data such as hours worked.
 
-### Dataset Files
+## Getting Started
 
-- **Mining_Safety_Raw_Messy.csv:** Contains raw records with formatting inconsistencies and missing-value variations, intended for data-cleaning practice.
-- **Mining_Safety_Optimized.csv:** Contains the corresponding cleaned reference records, used to validate the data-cleaning process.
+### Dependencies
 
-### Key Dataset Attributes
+* Python 3
+* Google Colab or Jupyter Notebook
+* Pandas, NumPy, Matplotlib, and Seaborn
+* Internet access to load the [raw CSV](./Mining%20Safety%20Analysis%20-%20Raw%20Dataset.csv) from GitHub
 
-The dataset contains information related to:
+### Installing
 
-- Mine identification and operator details.
-- Coal and metal mining operations.
-- Accident dates, years, quarters, and reported times.
-- Injury severity and number of injuries.
-- Worker experience, occupation, and activities.
-- Accident classifications and accident types.
-- Injury sources, nature of injuries, and affected body parts.
-- Restricted workdays and lost workdays.
+* Open the [project notebook in Google Colab](https://colab.research.google.com/drive/1R-y-ZNaBFGOuzbdZYz8_Py6It4awSuNq?usp=sharing).
+* Select **File → Save a copy in Drive** to keep your own editable version.
+* For local use, download the notebook as an `.ipynb` file and run these commands in a terminal.
 
-## 🎯 Project Objectives
-
-- Analyze mining accident trends across different years and quarters.
-- Identify common accident types and classifications.
-- Examine injury severity and the number of reported injuries.
-- Explore accident patterns across coal and metal mining operations.
-- Understand the relationship between worker experience and accident outcomes.
-- Identify frequently reported injury sources and affected body parts.
-- Generate meaningful insights to highlight potential workplace safety improvements.
-
-## 🛠️ Tools & Technologies
-
-- **Python:** Programming and data analysis.
-- **Pandas:** Data cleaning and manipulation.
-- **NumPy:** Numerical operations.
-- **Matplotlib:** Data visualization.
-- **Seaborn:** Statistical visualization.
-- **Jupyter Notebook:** Interactive analysis and documentation.
-
-## 🔍 Expected Analysis
-
-The project will include data cleaning, exploratory data analysis (EDA), statistical summaries, and visualizations to understand accident distributions and injury patterns.
-
-The analysis will focus on identifying significant trends, comparing different mining categories, and examining factors associated with reported accidents and injuries.
-
-## 📊 Expected Outcome
-
-The project aims to provide a better understanding of historical mining accident patterns through data-driven analysis. The findings can help identify frequently reported accident categories, injury trends, and areas that may require greater attention to workplace safety.
-
-## 📁 Project Structure
-
-```text
-Mining-Safety-Analytics/
-│
-├── Dataset/
-│   ├── Mining_Safety_Raw_Messy.csv
-│   └── Mining_Safety_Optimized.csv
-│
-├── Notebook/
-│   └── Mining_Safety_Analysis.ipynb
-│
-├── Documentation/
-│   └── Mining_Safety_Dataset_Documentation.docx
-│
-└── README.md
+```bash
+python -m pip install jupyter "pandas>=2.0" numpy matplotlib "seaborn>=0.13"
+jupyter notebook
 ```
 
-## 📚 Data Source
+### Executing program
 
-[U.S. Mine Safety and Health Administration (MSHA) - Accident Dataset](https://arlweb.msha.gov/opengovernmentdata/DataSets/Accidents.zip)
+* In Colab, select **Runtime → Run all**. In Jupyter, open the downloaded notebook and run all cells in order.
+* Review the data quality checks and statistical summaries.
+* Explore the charts for accident trends, injury severity, employee experience, and workdays lost.
+* The final cell exports `Mining_Safety_Cleaned.csv`. In Colab, download it from the **Files** panel.
 
-## 👩‍💻 Author
+## Help
 
-**Sharnitha Raj**
+If the dataset fails to load, check the raw CSV link above. If a variable is undefined, rerun the notebook from the first cell.
 
-## 📝 Note
+After preprocessing, run this check in a notebook cell.
 
-This project uses historical accident records from U.S. mining operations. The findings are limited to the dataset used and should not be generalized to all mining operations.
+```python
+print(df.shape)
+print(df["DOCUMENT_NO"].nunique())
+print(df["INJURY_STATUS"].value_counts().to_dict())
+```
+
+Expected output
+
+```text
+(9000, 29)
+9000
+{'Injury Reported': 8003, 'No Injury': 997}
+```
+
+## Authors
+
+**Sharnitha Raj**  
+GitHub [@Sharnitharaj](https://github.com/Sharnitharaj)
+
+## Version History
+
+* **Current revision**
+    * Standardized category labels and corrected injury status classification.
+    * Added statistical summaries and regenerated all 16 charts.
+* **Initial analysis**
+    * Loaded and inspected the raw accident reports.
+    * Explored accident trends and injury outcomes.
+
+## License
+
+No license is specified in this README.
+
+## Acknowledgments
+
+* [U.S. Mine Safety and Health Administration (MSHA)](https://arlweb.msha.gov/opengovernmentdata/DataSets/Accidents.zip) for the original accident data.
+* [Python Basic Project](https://github.com/geethag-sys/Python_basic_project/blob/main/README.md) for the README format.

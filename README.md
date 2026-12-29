@@ -1,6 +1,4 @@
-# Project Title
-
-Mining Safety & Accident Risk Analytics
+#Mining Safety & Accident Risk Analytics
 
 ## Description
 
